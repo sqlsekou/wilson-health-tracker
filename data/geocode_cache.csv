@@ -73,6 +73,7 @@ key,street,city,zip,lat,lon,source,precision
 104 north greenwood street|lebanon|37087,104 North Greenwood Street,Lebanon,37087,36.208640659666,-86.296109655509,census,address (exact)
 1040 charlie daniels pkwy|mt. juliet|37122,1040 Charlie Daniels Pkwy,Mt. Juliet,37122,36.221623922542,-86.513710589204,census,address (exact)
 1041 w main st|lebanon|37087,1041 W. Main St.,Lebanon,37087,36.212335758418,-86.3184542978,census,address (exact)
+1042 w main st|lebanon|37087,1042 W Main St,Lebanon,37087,36.211953735463,-86.317449134998,census,address (exact)
 1043 nighthawk ln|mt. juliet|37122,1043 Nighthawk Ln,Mt. Juliet,37122,36.192728700238,-86.569286415081,census,address (exact)
 10471 hwy 109 n|lebanon|37087,10471 Hwy 109 N,Lebanon,37087,36.330035431322,-86.436281962573,census,address (non_exact)
 10471 tn 109|lebanon|37087,10471 TN 109,Lebanon,37087,36.330035431322,-86.436281962573,census,address (exact)
@@ -507,6 +508,7 @@ key,street,city,zip,lat,lon,source,precision
 340 s cumberland st|lebanon|37087,340 S Cumberland St,Lebanon,37087,36.201660740774,-86.292081648031,census,address (exact)
 340 south cumberland street|lebanon|37087,340 South Cumberland Street,Lebanon,37087,36.201660740774,-86.292081648031,census,address (exact)
 3400 fawns creek crossing|mt. juliet|37122,3400 Fawns Creek Crossing,Mt. Juliet,37122,36.200055,-86.5186054,nominatim,city centroid
+341 hartmann dr|lebanon|37087,341 Hartmann Dr,Lebanon,37087,36.228417142914,-86.318417511377,census,address (exact)
 3414 percy priest drive|nashville|37214,3414 Percy Priest Drive,Nashville,37214,36.153074886327,-86.630384022017,census,address (exact)
 3423 percy priest drive|nashville|37214,3423 Percy Priest Drive,Nashville,37214,36.15291554971,-86.630138033297,census,address (exact)
 343 gibson drive|lebanon|37087,343 Gibson Drive,Lebanon,37087,36.246958619194,-86.43852219864,census,address (exact)
@@ -649,6 +651,7 @@ key,street,city,zip,lat,lon,source,precision
 537 quarry rd|mt. juliet|37122,537 Quarry Rd,Mt. Juliet,37122,36.224263677715,-86.43568950718,census,address (exact)
 5411 pisano st|mt. juliet|37122,5411 Pisano St,Mt. Juliet,37122,36.220579704411,-86.495038517495,census,address (exact)
 545 amber dr|mt. juliet|37122,545 Amber Dr,Mt. Juliet,37122,36.121238601313,-86.441039802711,census,address (exact)
+555 pleasant grove rd|mt. juliet|37122,555 Pleasant Grove Rd,Mt. Juliet,37122,36.175478931178,-86.521810127905,census,address (exact)
 555 providence trail|mt. juliet|37122,555 Providence Trail,Mt. Juliet,37122,36.163313036996,-86.503166832659,census,address (exact)
 555 providence trl|mt. juliet|37122,555 Providence Trl,Mt. Juliet,37122,36.163313036996,-86.503166832659,census,address (exact)
 563 main st|mt. juliet|37122,563 Main St,Mt. Juliet,37122,36.203130539135,-86.527849845751,census,address (exact)
