@@ -303,6 +303,7 @@ key,street,city,zip,lat,lon,source,precision
 1504 w main st|lebanon|37087,1504 W. Main St,Lebanon,37087,36.218725676573,-86.337403988279,census,address (exact)
 151 adams lane plz|mt. juliet|37122,151 Adams Lane Plz,Mt. Juliet,37122,36.168978295065,-86.517715974885,census,address (non_exact)
 151 adams ln|mt. juliet|37122,151 Adams Ln,Mt. Juliet,37122,36.168978295065,-86.517715974885,census,address (exact)
+1510 franklin rd b|lebanon|37090,1510 Franklin Rd B,Lebanon,37090,36.18443423979,-86.322313637498,census,address (non_exact)
 1519 martha-leeville rd|lebanon|37090,1519 Martha-Leeville Rd,Lebanon,37090,36.208025289908,-86.414503118901,census,address (exact)
 1526 n mt juliet rd|mt. juliet|37122,1526 N Mt Juliet Rd,Mt. Juliet,37122,36.192704123947,-86.516078257813,census,address (exact)
 1530 hartmann drive|lebanon|37087,1530 Hartmann Drive,Lebanon,37087,36.2351775,-86.2774013,nominatim,address
